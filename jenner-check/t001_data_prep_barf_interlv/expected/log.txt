@@ -1,0 +1,56 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA barf
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote barf (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ho
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote ho (5 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mult_cat
+
+
+NOTE: Read 5 rows from ho.
+NOTE: Read 5 rows from ho.
+NOTE: Read 5 rows from ho.
+NOTE: Read 5 rows from ho.
+NOTE: Read 5 rows from ho.
+NOTE: Read 5 rows from ho.
+NOTE: Wrote mult_cat (30 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA barf_interlv
+
+
+NOTE: Read 5 rows from work.barf.
+NOTE: Read 5 rows from work.mult_cat.
+NOTE: Wrote barf_interlv (5 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=barf_interlv
+
+NOTE: Read 5 rows from barf_interlv.
+NOTE: Wrote barf_interlv_wrkplace_sort (5 rows, 19 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: For each station is there is a correlation betweenthe percentage of riders with no vehicle and percentage of high frequency riders.
+NOTE: Option TITLE2 changed to Rationale:This would help us to find if the percentage of riders with novehicle are also part of high frequency riders.
+NOTE: PROC CORR data=barf_interlv
+
+NOTE: Option TITLE2 changed to Research Question: Find the stations which has the highest percentageof low frequency riders ?.
+NOTE: PROC MEANS
+NOTE: Output dataset TEMP_MEAN_LOW_FREQ has 1 observations and 2 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=TEMP_MEAN_LOW_FREQ
+

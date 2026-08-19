@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep_barf_interlv",
+  "source_file": "STAT6250-01_w17-team-3_project2_data_preparation.sas + STAT6250-01_w17-team-3_project2_data_analysis_by_AD.sas",
+  "source_blob_sha": "07a2539b4556e08f0e12564a29639828aa1f5016 (data_preparation.sas), a081ab92e4330d90db58c695785278804d5c30d9 (data_analysis_by_AD.sas)",
+  "source_commit": "f11ed927e9c62f7a771cc3627822e79ad8e9e74e",
+  "notes": "Original builds 'barf' (Bay Area Ridership File, station x demographic-% matrix) and 'ho' (HomeOrigin survey) by proc http + proc import dbms=xls from bart.gov / a filebin.ca mirror, then interleaves them into barf_interlv and runs data_analysis_by_AD.sas's PROC CORR (NO_V vs HIGH_FREQ) and PROC MEANS/PRINT (max LOW_FREQ station) research questions. Substituted the two proc http + proc import xls fetches with inline DATALINES matching the real column schema (UID, 2-letter station codes, station-level percentage columns) with fabricated station-level values -- same shape as the real BART aggregate ridership/demographic-survey extracts, sampled 5 stations. retain/keep column lists, the mult_cat stacking step, and the barf_interlv interleave/sort logic kept verbatim. The PROC MEANS/PRINT block's WHERE _STAT_='MAX' filtering an output dataset that only contains _STAT_='MEAN' (MEAN-only requested) is the original script's own logic and reproduces its 'No observations in dataset' result faithfully -- not a bug introduced by this bundle."
+}

@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA jan_mar_EMBR
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote jan_mar_EMBR (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA barf_interlv
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote barf_interlv (5 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=barf_interlv
+
+NOTE: Read 5 rows from barf_interlv.
+NOTE: Wrote barf_interlv_wrkplace_sort (5 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=barf_interlv
+
+NOTE: Read 5 rows from barf_interlv.
+NOTE: Wrote barf_interlv_SH (5 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question:How significantly does the ridership changes in Embercadero station on new year's eve as compare to any normal day?.
+NOTE: PROC MEANS
+NOTE: Output dataset jan_mar_EMBR_out has 2 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=jan_mar_EMBR_out
+
+NOTE: PROC PRINT completed: 2 observations printed, 3 variables
+NOTE: Option TITLE changed to  Research Question: Does the ridership significantely differs for San Francisco stations as compared to the stations in Hayward and Fremont area for a given month?.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to  Research Question:Which station has the highest bart ridership for the reason of workplace and what are the top two destinations of their work?.
+NOTE: PROC PRINT data=barf_interlv_wrkplace_sort
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: PROC PRINT data=barf_interlv_SH
+
+NOTE: PROC PRINT completed: 2 observations printed, 1 variables
