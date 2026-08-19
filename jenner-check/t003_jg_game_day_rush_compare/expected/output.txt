@@ -1,0 +1,33 @@
+Research Question: Does BART ridership significantly differ from normal weekday operations as compared to operations during an afternoon when the San Francisco Giants baseball team is having a downtown baseball game at ATT Park?
+
+
+Percent Change of BART Ridership During Baseball Game vs Normal Weekday:
+------------------------------------------------------------------------
+                                                           23.4782608696
+
+Normal BART Exits - Weekday
+---------------------------
+                        575
+
+Game Day BART Exits - Weekday
+-----------------------------
+                          710
+
+Research Question: How do ridership station exits compare (i.e. % change) for both Embarcadero and Montgomery Street stations with respect to morning and evening rush hours?
+
+
+Station  Total # of Morning Exits
+-------  ------------------------
+EMBR                          270
+MONT                          323
+
+Station  Total # of Evening Exits
+-------  ------------------------
+EMBR                          345
+MONT                          415
+
+Station  % Change - Ridership
+-------  --------------------
+EMBR            27.7777777778
+MONT            28.4829721362
+

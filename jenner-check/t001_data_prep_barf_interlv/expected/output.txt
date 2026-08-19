@@ -1,0 +1,23 @@
+Research Question: For each station is there is a correlation betweenthe percentage of riders with no vehicle and percentage of high frequency riders
+ Rationale:This would help us to find if the percentage of riders with novehicle are also part of high frequency riders
+
+                    The CORR Procedure
+                       2 Variables:    NO_V   HIGH_FREQ
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+NO_V              5   0.08380   0.03258   0.41900   0.05600   0.13700
+HIGH_FREQ         5   0.60940   0.07059   3.04700   0.51200   0.70100
+   Pearson Correlation Coefficients, N = 5
+          Prob > |r| under H0: Rho=0
+                NO_V  HIGH_FREQ
+--------  --------  --------
+NO_V       1.00000  -0.03735
+              .       0.9525
+HIGH_FREQ  -0.03735   1.00000
+            0.9525      .
+             Research Question: Find the stations which has the highest percentageof low frequency riders ?
+
+
+No observations in dataset.
+

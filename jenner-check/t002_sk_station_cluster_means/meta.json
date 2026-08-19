@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sk_station_cluster_means",
+  "source_file": "STAT6250-01_w17-team-3_project2_data_preparation.sas + STAT6250-01_w17-team-3_project2_data_analysis_by_SK.sas",
+  "source_blob_sha": "07a2539b4556e08f0e12564a29639828aa1f5016 (data_preparation.sas), c083887de4abe3940a3db6133c43582ab6d63c1f (data_analysis_by_SK.sas)",
+  "source_commit": "f11ed927e9c62f7a771cc3627822e79ad8e9e74e",
+  "notes": "Original builds jan_mar_EMBR (Embarcadero hourly entries, hours 0-2, Jan 1 + Mar 31 2016) from the hourly origin-destination extracts, and barf_interlv (station x demographic-% matrix, SF financial-district vs Hayward/Fremont clusters), then data_analysis_by_SK.sas runs three research questions: New Year's Eve vs normal-day Embarcadero ridership (PROC MEANS by date), SF-cluster vs Fremont-cluster average ridership (PROC MEANS with labeled VAR list), and top station/top-2-destinations for workplace-commute ridership (PROC SORT DESCENDING + PROC PRINT obs=1/obs=2). Substituted the proc http + proc import xls fetches with inline DATALINES matching the real DATE/HOUR/ENTRY/NUM and UID+station-code+percentage schemas, fabricated values, 5-6 rows each. DATA/PROC logic, labels, and sort/filter structure kept verbatim."
+}

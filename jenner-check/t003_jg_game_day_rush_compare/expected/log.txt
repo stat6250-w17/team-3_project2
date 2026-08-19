@@ -1,0 +1,121 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA sep30
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote sep30 (18 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mar31
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote mar31 (18 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=sep30
+
+NOTE: Read 18 rows from sep30.
+NOTE: Wrote arrv (18 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=mar31
+
+NOTE: Read 18 rows from mar31.
+NOTE: Wrote arrv_off (18 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=sep30
+
+NOTE: Read 18 rows from sep30.
+NOTE: Wrote temp_a (18 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA f_dist_stns_rush
+
+
+NOTE: Read 6 rows from temp_a.
+NOTE: Wrote f_dist_stns_rush (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA f_dist_stns_rush_pm
+
+
+NOTE: Read 6 rows from temp_a.
+NOTE: Wrote f_dist_stns_rush_pm (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA m_rush
+
+
+NOTE: Read 6 rows from f_dist_stns_rush.
+NOTE: Wrote m_rush (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pm_rush
+
+
+NOTE: Read 6 rows from f_dist_stns_rush_pm.
+NOTE: Wrote pm_rush (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_avg_off
+
+
+NOTE: Read 3 rows from arrv_off.
+NOTE: Wrote pop_avg_off (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_avg_game
+
+
+NOTE: Read 3 rows from arrv.
+NOTE: Wrote pop_avg_game (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA match_merge_records
+
+
+NOTE: Read 1 rows from pop_avg_game.
+NOTE: Read 1 rows from pop_avg_off.
+NOTE: Wrote match_merge_records (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA compare_am_pm_rush
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 2 rows from m_rush.
+NOTE: Read 2 rows from pm_rush.
+NOTE: Wrote compare_am_pm_rush (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: Does BART ridership significantly differ from normal weekday operations as compared to operations during an afternoon when the San Francisco Giants baseball team is having a downtown baseball game at ATT Park?.
+NOTE: PROC PRINT data=match_merge_records
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: PROC PRINT data=pop_avg_off
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: PROC PRINT data=pop_avg_game
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: How do ridership station exits compare (i.e. % change) for both Embarcadero and Montgomery Street stations with respect to morning and evening rush hours?.
+NOTE: PROC PRINT data=m_rush
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC PRINT data=pm_rush
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC PRINT data=compare_am_pm_rush
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

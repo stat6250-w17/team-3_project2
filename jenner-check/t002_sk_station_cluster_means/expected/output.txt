@@ -1,0 +1,40 @@
+Research Question:How significantly does the ridership changes in Embercadero station on new year's eve as compare to any normal day?
+
+
+     date  Measure  Average Ridership
+---------  -------  -----------------
+01JAN2016  MEAN                    89
+31MAR2016  MEAN                    10
+
+ Research Question: Does the ridership significantely differs for San Francisco stations as compared to the stations in Hayward and Fremont area for a given month?
+
+                                                  The MEANS Procedure
+
+ Variable  Label                                      Mean
+ ---------------------------------------------------------
+ EM        Embarcadero( SFO station)           382.4000000
+ MT        Montgomery (SFO Station)            365.4600000
+ PL        Powell Street (SFO Station)         275.1800000
+ CC        Civic Center( SFO Station)          271.3400000
+ HY        Hayward (Fremont Station)            67.8600000
+ SH        south Hayward (Fremont station)      72.3400000
+ UC        Union City ( Fremont Station)        64.5000000
+ FM        Fremont (Fremont Station)            73.6600000
+ ---------------------------------------------------------
+
+ Research Question:Which station has the highest bart ridership for the reason of workplace and what are the top two destinations of their work?
+
+
+  Obs  Top Station with work ridership
+-----  -------------------------------
+    1  SouthHayward
+
+... 4 more observations (showing 1 of 5)
+
+  Obs   Top destinations for workplace
+-----  -------------------------------
+    1  SouthHayward
+    2  CivicCenter
+
+... 3 more observations (showing 2 of 5)
+

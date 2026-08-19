@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_jg_game_day_rush_compare",
+  "source_file": "STAT6250-01_w17-team-3_project2_data_preparation.sas + STAT6250-01_w17-team-3_project2_data_analysis_by_JG.sas",
+  "source_blob_sha": "07a2539b4556e08f0e12564a29639828aa1f5016 (data_preparation.sas), 56162f1aae9975287a45aceeed0cccda5016c66d (data_analysis_by_JG.sas)",
+  "source_commit": "f11ed927e9c62f7a771cc3627822e79ad8e9e74e",
+  "notes": "Original sorts the Sept 30 2016 (Giants game day) and Mar 31 2016 (control day) hourly exit extracts by exit+hour, filters to SF financial-district stations during AM/PM rush windows, accumulates per-station totals with a first./last. running-sum BY-group pattern (m_rush/pm_rush), then MERGEs AM and PM totals (rename=(tot_num=am_tot_num/pm_tot_num)) to compute percent change, and separately compares 2pm ridership game-day vs control-day for a ridership-bump percentage. Substituted the proc http + proc import xls fetches for sep30/mar31 with inline DATALINES matching the real DATE/HOUR/EXIT/NUM schema (financial-district + civic-center stations, rush-hour rows only, fabricated counts). DATA/PROC logic -- sort, where-filter, first./last. accumulation, merge+rename, percent-change formula -- kept verbatim."
+}
